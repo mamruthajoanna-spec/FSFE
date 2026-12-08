@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Starlight Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header and navigation bar -->
+    <header>
+        <h2 class="logo">THE STARLIGHT HOTEL</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#rooms">Rooms</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main welcome section -->
+    <section class="hero" id="home">
+        <h1>Welcome to The Starlight Hotel</h1>
+        <p>Enjoy a comfortable stay with us.</p>
+        <a class="button" href="#rooms">View Rooms</a>
+    </section>
+
+    <!-- About the hotel -->
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>Welcome to The Starlight Hotel. We provide comfortable rooms, friendly service and useful facilities to make your stay enjoyable.</p>
+    </section>
+
+    <!-- Room details -->
+    <section class="rooms" id="rooms">
+        <h2>Our Rooms</h2>
+        <div class="room-container">
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=80" alt="Deluxe hotel room">
+                <h3>Deluxe Room</h3>
+                <p>Comfortable room with a large bed.</p>
+                <p class="price">₹4,500 per night</p>
+            </div>
+
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80" alt="Executive hotel suite">
+                <h3>Executive Suite</h3>
+                <p>Spacious room with a separate sitting area.</p>
+                <p class="price">₹7,200 per night</p>
+            </div>
+
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=900&q=80" alt="Family hotel room">
+                <h3>Family Room</h3>
+                <p>A larger room suitable for families.</p>
+                <p class="price">₹5,800 per night</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking form (visual demo only) -->
+    <section class="booking" id="contact">
+        <h2>Book Your Stay</h2>
+        <form action="#" method="get">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+            <label for="checkin">Check-in Date:</label>
+            <input type="date" id="checkin" name="checkin" required>
+
+            <label for="checkout">Check-out Date:</label>
+            <input type="date" id="checkout" name="checkout" required>
+
+            <label for="guests">Number of Guests:</label>
+            <select id="guests" name="guests">
+                <option>1</option>
+                <option selected>2</option>
+                <option>3</option>
+                <option>4</option>
+            </select>
+
+            <label for="room">Choose a Room:</label>
+            <select id="room" name="room">
+                <option>Deluxe Room</option>
+                <option>Executive Suite</option>
+                <option>Family Room</option>
+            </select>
+
+            <button type="submit">Submit Booking</button>
+        </form>
+        
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 The Starlight Hotel </p>
+    </footer>
+
+</body>
+</html>
